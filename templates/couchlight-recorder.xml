@@ -4,6 +4,7 @@
   <Repository>ghcr.io/dj13990/couchlight-recorder:latest</Repository>
   <Registry>https://github.com/dj13990/couchlight-recorder/pkgs/container/couchlight-recorder</Registry>
   <TemplateURL>https://raw.githubusercontent.com/dj13990/couchlight-recorder/main/templates/couchlight-recorder.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/dj13990/couchlight-recorder/main/templates/icon.png</Icon>
   <Category>MediaServer:Video Tools:Utilities</Category>
   <ExtraSearchTerms>couchlight iptv recorder dvr apple tv iphone ipad</ExtraSearchTerms>
   <Shell>sh</Shell>
