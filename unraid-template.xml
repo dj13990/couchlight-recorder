@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>CouchLight-Recorder</Name>
+  <Repository>ghcr.io/dj13990/couchlight-recorder:latest</Repository>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/dj13990/couchlight-recorder-unraid</Support>
+  <Project>https://github.com/dj13990/couchlight-recorder-unraid</Project>
+  <Overview>Records what CouchLight on your iPhone and iPad asks for (Apple TV and Mac coming soon). No Mac needed; devices set up on their own work too. Open the page and sign in with the Apple Account your devices use for iCloud.</Overview>
+  <WebUI>http://[IP]:[PORT:8790]/</WebUI>
+  <Config Name="Page and recordings" Target="8790" Default="8790" Mode="tcp" Description="The sign-in page, and where your devices play recordings at home." Type="Port" Display="always" Required="true" Mask="false">8790</Config>
+  <Config Name="Settings" Target="/config" Default="/mnt/user/appdata/couchlight-recorder" Mode="rw" Description="Sign-in, your setup and the recordings list." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/couchlight-recorder</Config>
+  <Config Name="Recordings" Target="/recordings" Default="/mnt/user/CouchLight Recordings" Mode="rw" Description="Where recordings go (the CouchLight Recordings share)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/CouchLight Recordings</Config>
+  <Config Name="Server addresses" Target="HOST_ADDRESSES" Default="" Mode="" Description="This server's address on your home network (for example 192.168.1.20), so your devices can play recordings from it. Several: separate with commas." Type="Variable" Display="always" Required="true" Mask="false"></Config>
+  <Config Name="Record" Target="RECORD" Default="on" Mode="" Description="on: records what your devices ask for. off: only signs in and follows your devices' setup." Type="Variable" Display="always" Required="false" Mask="false">on</Config>
+  <Config Name="Quick Sync" Target="/dev/dri" Default="/dev/dri" Mode="" Description="Intel graphics for making travel copies faster (leave out if the server has none)." Type="Device" Display="advanced" Required="false" Mask="false">/dev/dri</Config>
+</Container>
