@@ -44,3 +44,7 @@ Your sign-in and settings live only in the /config folder you chose. Keep that f
 ## Unraid
 
 Install from Community Apps (search CouchLight), or add templates/couchlight-recorder.xml from this repo as a template.
+
+## License
+
+The files in this repository (template, README, icon) are MIT licensed. The CouchLight app and the container image are separate and are not covered by this license.
