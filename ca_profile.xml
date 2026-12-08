@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Repository>
+  <Profile>Docker install files for the CouchLight Recorder, a small home recorder for CouchLight on iPhone and iPad (Apple TV and Mac coming soon). It records what your devices ask for and plays it back on your home network. No Mac needed.</Profile>
+  <WebPage>https://couchlight.app</WebPage>
+  <Icon>https://raw.githubusercontent.com/dj13990/couchlight-recorder/main/templates/icon.png</Icon>
+</Repository>
