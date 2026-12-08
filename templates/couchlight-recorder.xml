@@ -10,7 +10,7 @@
   <Shell>sh</Shell>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
-  <Support>https://github.com/dj13990/couchlight-recorder</Support>
+  <Support>https://github.com/dj13990/couchlight-recorder/issues</Support>
   <Project>https://github.com/dj13990/couchlight-recorder</Project>
   <Overview>Records what CouchLight on your iPhone and iPad asks for (Apple TV and Mac coming soon). No Mac needed; devices set up on their own work too. Open the page and sign in with the Apple Account your devices use for iCloud.</Overview>
   <WebUI>http://[IP]:[PORT:8790]/</WebUI>
