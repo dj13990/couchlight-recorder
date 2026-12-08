@@ -38,6 +38,7 @@ Your sign-in and settings live only in the /config folder you chose. Keep that f
 ## Settings
 
 - RECORD: on records what your devices ask for. off only signs in and follows your devices' setup.
+- PREMAKE: on (default) makes the smaller take-it-with-you copy of each finished recording ahead of time, about 1 GB an hour of extra disk. off makes it when you ask.
 - HOST_ADDRESSES: this server's home-network address (several allowed, separated by commas).
 - Quick Sync: on Unraid, pass /dev/dri for faster travel copies. Leave it out if you have no Intel graphics.
 
