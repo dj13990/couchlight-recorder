@@ -4,8 +4,8 @@
   <Repository>ghcr.io/dj13990/couchlight-recorder:latest</Repository>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
-  <Support>https://github.com/dj13990/couchlight-recorder-unraid</Support>
-  <Project>https://github.com/dj13990/couchlight-recorder-unraid</Project>
+  <Support>https://github.com/dj13990/couchlight-recorder</Support>
+  <Project>https://github.com/dj13990/couchlight-recorder</Project>
   <Overview>Records what CouchLight on your iPhone and iPad asks for (Apple TV and Mac coming soon). No Mac needed; devices set up on their own work too. Open the page and sign in with the Apple Account your devices use for iCloud.</Overview>
   <WebUI>http://[IP]:[PORT:8790]/</WebUI>
   <Config Name="Page and recordings" Target="8790" Default="8790" Mode="tcp" Description="The sign-in page, and where your devices play recordings at home." Type="Port" Display="always" Required="true" Mask="false">8790</Config>
