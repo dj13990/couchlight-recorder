@@ -43,4 +43,4 @@ Your sign-in and settings live only in the /config folder you chose. Keep that f
 
 ## Unraid
 
-Add unraid-template.xml from this repo as a template, or search Community Apps once listed.
+Install from Community Apps (search CouchLight), or add templates/couchlight-recorder.xml from this repo as a template.

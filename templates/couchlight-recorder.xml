@@ -2,6 +2,11 @@
 <Container version="2">
   <Name>CouchLight-Recorder</Name>
   <Repository>ghcr.io/dj13990/couchlight-recorder:latest</Repository>
+  <Registry>https://github.com/dj13990/couchlight-recorder/pkgs/container/couchlight-recorder</Registry>
+  <TemplateURL>https://raw.githubusercontent.com/dj13990/couchlight-recorder/main/templates/couchlight-recorder.xml</TemplateURL>
+  <Category>MediaServer:Video Tools:Utilities</Category>
+  <ExtraSearchTerms>couchlight iptv recorder dvr apple tv iphone ipad</ExtraSearchTerms>
+  <Shell>sh</Shell>
   <Network>bridge</Network>
   <Privileged>false</Privileged>
   <Support>https://github.com/dj13990/couchlight-recorder</Support>
