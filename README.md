@@ -1,6 +1,6 @@
 # CouchLight Recorder (Docker)
 
-A small home server for CouchLight. It records what CouchLight on your iPhone and iPad asks for and plays it back on your home network. Apple TV and Mac are coming soon.
+A small home server for CouchLight. It records what CouchLight on your iPhone, iPad and Apple TV asks for and plays it back on your home network.
 
 ## Install with Docker
 
