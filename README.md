@@ -6,6 +6,7 @@ A small home server for CouchLight. It records what CouchLight on your iPhone, i
 
     docker run -d --name couchlight-recorder --restart unless-stopped \
       -p 8790:8790 \
+      -p 8791:8791 \
       -e HOST_ADDRESSES=192.168.1.20 \
       -v /path/to/config:/config \
       -v /path/to/recordings:/recordings \
@@ -19,7 +20,7 @@ Replace 192.168.1.20 with this machine's address on your home network, and the t
       couchlight-recorder:
         image: ghcr.io/dj13990/couchlight-recorder:latest
         restart: unless-stopped
-        ports: ["8790:8790"]
+        ports: ["8790:8790", "8791:8791"]
         environment:
           HOST_ADDRESSES: 192.168.1.20
           RECORD: "on"
@@ -29,7 +30,7 @@ Replace 192.168.1.20 with this machine's address on your home network, and the t
 
 ## First run
 
-1. Open http://YOUR-SERVER:8790/ in a browser.
+1. Open http://YOUR-SERVER:8790/ in a browser. The same page is also at https://YOUR-SERVER:8791/ (encrypted). Your browser warns once that the certificate is the recorder's own: that is expected. Keep both ports on your home network only.
 2. Sign in with Apple once, using the Apple Account your devices use for iCloud.
 3. Apple may show an Allow prompt on your iPhone. If not, tap "Didn't get a verification code?" and ask for a text.
 

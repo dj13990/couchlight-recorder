@@ -13,8 +13,9 @@
   <Support>https://github.com/dj13990/couchlight-recorder/issues</Support>
   <Project>https://github.com/dj13990/couchlight-recorder</Project>
   <Overview>Records what CouchLight on your iPhone and iPad asks for (Apple TV and Mac coming soon). No Mac needed; devices set up on their own work too. Open the page and sign in with the Apple Account your devices use for iCloud.</Overview>
-  <WebUI>http://[IP]:[PORT:8790]/</WebUI>
+  <WebUI>https://[IP]:[PORT:8791]/</WebUI>
   <Config Name="Page and recordings" Target="8790" Default="8790" Mode="tcp" Description="The sign-in page, and where your devices play recordings at home." Type="Port" Display="always" Required="true" Mask="false">8790</Config>
+  <Config Name="Encrypted page" Target="8791" Default="8791" Mode="tcp" Description="The same sign-in page, encrypted. Your browser warns once that the certificate is the recorder's own: that is expected. Keep this and the other port on your home network only; never forward them to the internet." Type="Port" Display="always" Required="true" Mask="false">8791</Config>
   <Config Name="Settings" Target="/config" Default="/mnt/user/appdata/couchlight-recorder" Mode="rw" Description="Sign-in, your setup and the recordings list." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/couchlight-recorder</Config>
   <Config Name="Recordings" Target="/recordings" Default="/mnt/user/CouchLight Recordings" Mode="rw" Description="Where recordings go (the CouchLight Recordings share)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/CouchLight Recordings</Config>
   <Config Name="Server addresses" Target="HOST_ADDRESSES" Default="" Mode="" Description="This server's address on your home network (for example 192.168.1.20), so your devices can play recordings from it. Several: separate with commas." Type="Variable" Display="always" Required="true" Mask="false"></Config>
